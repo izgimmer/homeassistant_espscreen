@@ -35,4 +35,4 @@ HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=3 \
 ARG CHANNEL=""
 ENV SCREEN_CHANNEL="${CHANNEL}"
 ENTRYPOINT []
-CMD ["/bin/sh", "-c", "echo TESSARA_STARTUP_TEST; python3 /app/server.py; rc=$?; echo TESSARA_EXIT=$rc; exit $rc"]
+CMD ["/bin/sh", "-c", "echo VOR_PYTHON; python3 -u /app/server.py 2>&1; rc=$?; echo NACH_PYTHON_EXIT=$rc; sleep 30; exit $rc"]
