@@ -102,6 +102,7 @@ import preview_images
 import preview_events
 from page_capabilities import CapabilityCache, identity as page_identity
 
+CMD ["/bin/sh", "-c", "echo ANFANG_SERVER]
 
 def row_icon(eid, state, attrs, entry):
     """Codepoint of the icon Home Assistant shows for a row of a light's effects page, when the screen's fonts carry it."""
@@ -6966,3 +6967,6 @@ if __name__ == '__main__':
     # The signal arrives as GracefulExit once everything is cleaned up, as in aiohttp's own run_app: a normal stop.
     with contextlib.suppress(web.GracefulExit):
         asyncio.run(main())
+
+
+CMD ["/bin/sh", "-c", "echo ENDE_SERVER]
